@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alcancia</title>
+    <link rel="stylesheet" href="css/miStyle.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h1>Bienvenido a tu alcacia digital</h1>
+        <p>Tu dinero aqui esta a salvo</p>
+    </header>
+    <main>
+        <section>
+            <h2>Saldo Actual</h2>
+            <div id="saldoActual">0</div>
+        </section>
+        <section>
+            <h2>Agregar Dinero</h2>
+            <p>Selecciona la cantidad a depositar.</p>
+            
+            <form id="formDepositar">
+                <select id="moneda">
+                    <option value="1">$1</option>
+                    <option value="2">$2</option>
+                    <option value="5">$5</option>
+                    <option value="10">$10</option>
+                    <option value="20">$20</option>
+                    <option value="50">$50</option>
+                    <option value="100">$100</option>
+                    <option value="200">$200</option>
+                    <option value="500">$500</option>
+                </select>
+                <input type="submit" id="btnAgregar" value="Agregar">
+            </form>
+            
+        </section>
+        <section>
+            <h2>Retirar Dinero</h2>
+            <form id="formaRetiro">
+                <input type="number" id="cantidadRetiro" placeholder="Cantidad a retirar" required>
+                <input type="submit" id="btnRetirar" value="Retirar">
+            </form>
+        </section>
+
+        <section>
+            <h2>Historial de Transacciones</h2>
+            <div id="historialTransacciones"></div>
+        </section>
+    </main>
+    <script src="js/miScript.js"></script>
+</body>
+</html>
